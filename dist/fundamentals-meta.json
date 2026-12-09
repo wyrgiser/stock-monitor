@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T06:06:29.530Z",
+  "updatedAt": "2026-12-09T03:43:21.034Z",
   "source": "Eastmoney public financial data",
   "scope": "A shares",
   "totalAShares": 273,
-  "roeUpdated": 272,
+  "roeUpdated": 273,
   "yieldUpdated": 273,
-  "failures": 1
+  "failures": 0
 }
